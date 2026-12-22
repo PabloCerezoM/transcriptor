@@ -1,0 +1,10 @@
+.venv/
+modelos/
+salidas/
+terminos.txt
+__pycache__/
+*.mp4
+*.mkv
+*.m4a
+*.mp3
+*.wav

@@ -1,0 +1,5 @@
+# Nombres propios y siglas que conviene que reconozca, uno por línea.
+# Copia este fichero como terminos.txt y pon los tuyos (terminos.txt no se sube al repositorio).
+ServiceNow
+SharePoint
+Outlook
